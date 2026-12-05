@@ -1,6 +1,6 @@
 # BGGN213 Bioinformatics Portfolio
 
-Leya Ledvin (A15629760)
+Leya Ledvin
 
 This repo is for my UCSD bioinformatics class.
 
