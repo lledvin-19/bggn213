@@ -1,0 +1,15 @@
+---
+title: "Class_04"
+author: "Leya Ledvin"
+format: gfm
+editor: visual
+---
+
+#This is juat a txt file
+```{r}
+x <- 1:50
+plot(x)
+plot (x, sin(x))
+plot(x, sin(x), typ="l", col="blue", lwd=3)
+```
+
